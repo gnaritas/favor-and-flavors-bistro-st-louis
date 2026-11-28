@@ -1,0 +1,9 @@
+{
+  "name": "favor-and-flavors-bistro-st-louis-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Favor and Flavors Bistro — St. Louis MO — breakfast, brunch & dinner comfort plates (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
